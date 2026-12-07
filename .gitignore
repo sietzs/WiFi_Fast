@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.db
+*.db-*
+.playwright-mcp/
+.env
+# 원본 덤프·외부에서 받은 스킬은 저장소에 넣지 않음
+WiFi_Fast-repomix.xml
+design-skills/
+PLAN.md
+design-mockups/
+storage/
